@@ -1,0 +1,35 @@
+Sending all five tickets in one model request...
+
+MODEL JSON RESPONSE:
+{
+    "tickets": [
+        {
+            "ticket_id": "TICKET-01",
+            "predicted_label": "Billing"
+        },
+        {
+            "ticket_id": "TICKET-02",
+            "predicted_label": "Technical Issue"
+        },
+        {
+            "ticket_id": "TICKET-03",
+            "predicted_label": "Account Access"
+        },
+        {
+            "ticket_id": "TICKET-04",
+            "predicted_label": "Delivery Issue"
+        },
+        {
+            "ticket_id": "TICKET-05",
+            "predicted_label": "Feature Request"
+        }
+    ]
+}
+
+RESULT SUMMARY
+========================================
+Valid JSON responses: 1 / 1
+Valid ticket records: 5 / 5
+Correct predictions: 5 / 5
+Accuracy: 100.0 %
+JSON validation: PASSED
