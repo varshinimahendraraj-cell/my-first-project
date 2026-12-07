@@ -1,0 +1,35 @@
+=======================================================
+ZERO-SHOT VS FEW-SHOT PROMPT COMPARISON
+=======================================================
+
+Ticket ID: TICKET-01
+Expected: Billing
+Zero-Shot: Billing
+Few-Shot: Billing
+
+Ticket ID: TICKET-02
+Expected: Technical Issue
+Zero-Shot: Invalid
+Few-Shot: Technical Issue
+
+Ticket ID: TICKET-03
+Expected: Account Access
+Zero-Shot: Invalid
+Few-Shot: Account Access
+
+Ticket ID: TICKET-04
+Expected: Delivery Issue
+Zero-Shot: Invalid
+Few-Shot: Delivery Issue
+
+Ticket ID: TICKET-05
+Expected: Feature Request
+Zero-Shot: Feature Request
+Few-Shot: Feature Request
+
+=======================================================
+FINAL RESULTS
+=======================================================
+Zero-Shot: 2 / 5 Accuracy: 40.0 %
+Few-Shot: 5 / 5 Accuracy: 100.0 %
+Few-Shot performed better.
