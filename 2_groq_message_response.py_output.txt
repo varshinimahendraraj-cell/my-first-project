@@ -1,0 +1,16 @@
+Call 1 (list):
+A Python list is an ordered collection of items that can be changed (you can add, remove, or modify elements). It can hold values of any type, even mixed together.  
+
+```python
+fruits = ["apple", "banana", "cherry"]  # a simple list of strings
+```
+----------------------------------------
+Call 2 (dictionary - independent):
+A Python dictionary is a collection that stores data as key‑value pairs, letting you look up a value by its unique key. It is mutable, so you can add, change, or remove entries after it’s created.
+
+```python
+# Example: a dictionary of a fruit's colors
+fruit_colors = {"apple": "red", "banana": "yellow", "grape": "purple"}
+print(fruit_colors["banana"])   # Output: yellow
+```
+----------------------------------------
