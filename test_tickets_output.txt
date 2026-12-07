@@ -1,0 +1,27 @@
+CUSTOMER SUPPORT TEST TICKETS
+=============================================
+
+Ticket ID: TICKET-01
+Message: I was charged twice for my monthly subscription.
+Expected Label: Billing
+---------------------------------------------
+
+Ticket ID: TICKET-02
+Message: The application crashes whenever I log in.
+Expected Label: Technical Issue
+---------------------------------------------
+
+Ticket ID: TICKET-03
+Message: I forgot my password and cannot access my account.
+Expected Label: Account Access
+---------------------------------------------
+
+Ticket ID: TICKET-04
+Message: My order has not been delivered.
+Expected Label: Delivery Issue
+---------------------------------------------
+
+Ticket ID: TICKET-05
+Message: Please add a dark mode feature.
+Expected Label: Feature Request
+---------------------------------------------
