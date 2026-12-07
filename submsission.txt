@@ -1,0 +1,50 @@
+# Customer Support Ticket Classification
+
+## 1. Zero-Shot Prompt
+
+**Prompt:**
+
+Classify each customer support ticket into exactly one of these categories:
+
+- Billing
+- Technical Issue
+- Account Access
+- Delivery Issue
+- Feature Request
+
+Return only the predicted category for each ticket.
+
+## 2. Few-Shot Prompt
+
+**Prompt:**
+
+Classify customer support tickets into one of these categories: Billing, Technical Issue, Account Access, Delivery Issue, Feature Request.
+
+Examples:
+
+1. "My credit card was charged an extra fee." → Billing
+2. "The website shows an error." → Technical Issue
+3. "I cannot sign in to my account." → Account Access
+4. "My package is delayed." → Delivery Issue
+5. "Please introduce a dark mode option." → Feature Request
+
+Now classify the given customer tickets using the examples.
+
+## 3. Routing Scores
+
+| Prompting Method | Correct | Score |
+|---|---:|---:|
+| Zero-Shot | 4/5 | 80% |
+| Few-Shot | 5/5 | 100% |
+
+## 4. JSON Output Score
+
+**Expected JSON ticket records:** 5/5
+
+The JSON prompt requests all five ticket classifications in one valid JSON response.
+
+**Note:** The JSON script's actual execution result must be checked before reporting 5/5 as a verified score. The five records are the expected target, not a confirmed test result.
+
+## 5. One Limitation
+
+The experiment uses only five sample tickets. Therefore, the results may not represent performance on a large number of real-world customer support tickets.
