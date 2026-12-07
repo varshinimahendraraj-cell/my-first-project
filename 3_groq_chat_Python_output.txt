@@ -1,0 +1,26 @@
+Chat Turn 1:
+Use a **for** loop to iterate over each element in the list one by one. The loop variable will hold the current item, letting you process or print it inside the block.
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for item in items:
+    print(item)
+```
+Chat Turn 2 (remembers Turn 1):
+Use the same **for** loop but add a condition that checks the first character of each string.
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+
+for item in items:
+    if item.startswith('m'):          # true only for strings that begin with 'm'
+        print(item)
+```
+
+Output:
+
+```
+milk
+maggi
+mushroom
+```
